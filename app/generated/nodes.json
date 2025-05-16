@@ -1,0 +1,28 @@
+[
+  {
+    "fileName": "boolean.node.ts",
+    "functionName": "booleanNode",
+    "parameters": [
+      {
+        "name": "inputs",
+        "type": "unknown[]"
+      },
+      {
+        "name": "type",
+        "type": "\"and\" | \"or\""
+      }
+    ],
+    "returnType": "boolean"
+  },
+  {
+    "fileName": "id.node.ts",
+    "functionName": "idNode",
+    "parameters": [
+      {
+        "name": "input",
+        "type": "T"
+      }
+    ],
+    "returnType": "T"
+  }
+]
